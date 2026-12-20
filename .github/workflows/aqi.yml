@@ -4,11 +4,11 @@ permissions:
   contents: write
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch:
 jobs:
   collect-data:
+    # Paused on request. Remove this condition and restore the schedule to resume.
+    if: ${{ false }}
     runs-on: ubuntu-latest
 
     steps:
